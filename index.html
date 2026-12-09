@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+
+    <h1>Student Management System</h1>
+
+    <p>Manage your student records easily</p>
+
+    </header>
+  
+    <div class="dashboard">
+
+    <div class="stat-card">
+        <h3>Total Students</h3>
+        <h2 id="totalStudents">0</h2>
+        <p id="studentsFound">Students Found: 0</p>
+    </div>
+
+    </div>
+    <h2>Add New Student</h2>
+
+    <form id="studentForm">
+
+        <label>Student Name:</label>
+        <input type="text" id="name" placeholder="Enter student name" required>
+
+        <label>Roll Number:</label>
+        <input type="text" id="roll" placeholder="Enter roll number" required>
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter email" required>
+
+        <button type="submit">Add Student</button>
+
+    </form>
+
+    <h2>Student List</h2>
+    <button type="button" id="exportCSV">
+    Export Students
+    </button>
+    <select id="sortOrder">
+    <option value="asc">Name (A-Z)</option>
+    <option value="desc">Name (Z-A)</option>
+    </select>
+    <div class="search-container">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search by name, roll number or email..."
+    >
+
+    <button type="button" id="clearSearch">
+        Clear Search
+    </button>
+
+    </div>
+    <div class="table-container">
+    <table border="1" width="100%">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll Number</th>
+                <th>Email</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentList">
+        </tbody>
+    </table>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
