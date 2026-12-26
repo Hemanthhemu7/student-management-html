@@ -1,147 +1,63 @@
-# Student Management System
+# Student Management Web Application
 
-A web-based Student Management System developed using HTML, CSS, and JavaScript. The application provides a simple and user-friendly interface to manage student records, including adding, viewing, editing, deleting, and searching student information.
+A responsive web-based Student Management System built with **HTML5, CSS3, JavaScript, and Local Storage**. Add, search, sort, edit, delete, and export student records directly in the browser.
 
-## Project Overview
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-0f5fca?style=for-the-badge)](https://hemanthhemu7.github.io/student-management-html/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#technologies-used)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](#technologies-used)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#technologies-used)
 
-The Student Management System is designed to simplify student record management through an interactive web interface. It demonstrates front-end web development concepts and basic data management functionality.
+## Features
 
-## Project Information
-
-- Details| Description
-- Project Name| Student Management System
-- Developer| Hemanth M
-- Frontend| HTML5, CSS3
-- Programming Language| JavaScript
-- Application Type| Web Application
-- Development Environment| Visual Studio Code
-- Browser Support| Chrome, Edge, Firefox
-- Project Category| BCA Portfolio Project
-- Project Status| Completed
-
-## Key Features
-
-- Add New Student Records
-- View All Student Details
-- Edit Existing Student Information
-- Delete Student Records
-- Search Students by Name
-- User-Friendly Interface
-- Form Input Validation
-- Dynamic Data Management
-- Interactive Web Interface
-- Responsive Design (if implemented)
+- Add, view, edit, and delete student records with form-based editing
+- Duplicate roll number detection (case-insensitive) and email validation
+- Live search by student name, roll number, or email
+- Sort records alphabetically (A–Z / Z–A)
+- Export student records to CSV (with UTF-8 BOM & proper CSV escaping)
+- Persistent client-side storage using Browser Local Storage
+- Responsive dashboard layout for desktop and mobile devices
 
 ## Technologies Used
 
-Technology| Purpose
-HTML5| Webpage Structure
-CSS3| Styling and Layout
-JavaScript| Application Logic and Interactivity
-Visual Studio Code| Development Environment
-Git and GitHub| Version Control and Project Hosting
-GitHub Pages| Website Deployment
-
-## Development Environment
-
-This project is developed on a laptop or desktop computer using professional web development tools.
-
-## Recommended Software:
-
-- Visual Studio Code
-- Google Chrome
-- Microsoft Edge
-- Mozilla Firefox
-
-## System Requirements
-
-- Windows / Linux / macOS
-- Visual Studio Code or another code editor
-- Modern web browser
-- Internet connection for accessing the hosted version
-
-## Installation and Setup
-
-Step 1: Clone the Repository
-
-Open the VS Code terminal or Command Prompt:
-
-git clone https://github.com/Hemanthhemu7/student-management-html.git
-
-Step 2: Open the Project Folder
-
-cd student-management-html
-
-Step 3: Open in Visual Studio Code
-
-1. Launch Visual Studio Code.
-2. Select File → Open Folder.
-3. Choose the project directory.
-4. Open "index.html".
-
-Step 4: Run the Application
-
-Open "index.html" in Google Chrome or another modern web browser.
-
-Alternatively, install the Live Server extension in VS Code and select Open with Live Server.
+| Technology | Purpose |
+| :--- | :--- |
+| HTML5 | Semantic page structure and accessible form markup |
+| CSS3 | Responsive layout, dashboard cards, and styling |
+| JavaScript | CRUD operations, search, sort, validation, CSV export |
+| Local Storage API | Client-side data persistence |
+| GitHub Pages | Live hosting |
 
 ## Project Structure
 
+```text
 student-management-html/
-│
 ├── index.html
 ├── style.css
 ├── script.js
+├── LICENSE
 └── README.md
+```
 
-## Technologies and Concepts Practiced
+## Run Locally
 
-- HTML Page Structure
-- CSS Styling and Layout
-- JavaScript Fundamentals
-- DOM Manipulation
-- Event Handling
-- Form Validation
-- Dynamic Data Rendering
-- CRUD Operations
-- Frontend Development
+```bash
+git clone https://github.com/Hemanthhemu7/student-management-html.git
+cd student-management-html
+```
 
-## Application Workflow
+Open `index.html` in any modern web browser.
 
-1. Open the Student Management System in a web browser.
-2. Enter student information.
-3. Add student records.
-4. View and search existing records.
-5. Edit or delete student information.
+## Live Demo
 
-## Deployment
-
-The project can be hosted using GitHub Pages.
-
-## GitHub Repository:
-
-https://github.com/Hemanthhemu7/student-management-html
-
-## Live Demo:
-
-Add your published GitHub Pages URL here once deployment is verified.
+https://hemanthhemu7.github.io/student-management-html/
 
 ## Author
 
-Hemanth M
+**Hemanth M** — Final-year BCA Student, University of Mysore
 
-BCA Student | Fresher | Aspiring IT Professional
-
-GitHub: https://github.com/Hemanthhemu7
-
-Portfolio: https://hemanthhemu7.github.io
-
-## Project Status
-
-Completed – Student Management System
-
-Developed as an academic portfolio project to demonstrate practical frontend development and JavaScript programming skills.
+- GitHub: [github.com/Hemanthhemu7](https://github.com/Hemanthhemu7)
+- Portfolio: [hemanthhemu7.github.io](https://hemanthhemu7.github.io)
 
 ## License
 
-This project is intended for educational and personal learning purposes.
+This project is licensed under the [MIT License](LICENSE).
